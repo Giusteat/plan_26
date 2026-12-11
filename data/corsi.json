@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:49+01:00",
+ "updated": "2026-12-11T22:01+01:00",
  "venues": {
   "lyra-prenzlauerberg": {
    "slug": "lyra-prenzlauerberg",
@@ -23134,27 +23134,6 @@
    "venue": "halenow-prenzlauer-berg-pilates-reformer"
   },
   {
-   "id": 110348221,
-   "title": "Pole L0 - L1 Beginners with Experience",
-   "teacherName": "Anastasiia C.",
-   "startDateTimeUTC": "2026-12-12T09:20:00+01:00",
-   "endDateTimeUTC": "2026-12-12T10:20:00+01:00",
-   "category": {
-    "id": 135,
-    "name": "Pole Dance"
-   },
-   "spots": {
-    "max": 15
-   },
-   "planTypesB2C": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "lyra-prenzlauerberg"
-  },
-  {
    "id": 109922667,
    "title": "SHAPE.NOW × FLEX&FLOW® EN",
    "teacherName": "Jessica K.",
@@ -23804,27 +23783,6 @@
    "venue": "soulsport"
   },
   {
-   "id": 109925706,
-   "title": "Mat - Strength",
-   "teacherName": "Sabrina I.",
-   "startDateTimeUTC": "2026-12-12T11:10:00+01:00",
-   "endDateTimeUTC": "2026-12-12T12:00:00+01:00",
-   "category": {
-    "id": 4,
-    "name": "Pilates"
-   },
-   "spots": {
-    "max": 12
-   },
-   "planTypesB2C": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "elevate-pilates"
-  },
-  {
    "id": 109924972,
    "title": "Reformer - Intermediate",
    "teacherName": "Isabella D.",
@@ -23836,6 +23794,27 @@
    },
    "spots": {
     "max": 15
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "elevate-pilates"
+  },
+  {
+   "id": 109925706,
+   "title": "Mat - Strength",
+   "teacherName": "Sabrina I.",
+   "startDateTimeUTC": "2026-12-12T11:10:00+01:00",
+   "endDateTimeUTC": "2026-12-12T12:00:00+01:00",
+   "category": {
+    "id": 4,
+    "name": "Pilates"
+   },
+   "spots": {
+    "max": 12
    },
    "planTypesB2C": [
     "M",
@@ -24242,27 +24221,6 @@
    "venue": "halenow-prenzlauer-berg"
   },
   {
-   "id": 109925726,
-   "title": "Reformer - Sculpt",
-   "teacherName": "Isabella D.",
-   "startDateTimeUTC": "2026-12-12T12:30:00+01:00",
-   "endDateTimeUTC": "2026-12-12T13:20:00+01:00",
-   "category": {
-    "id": 344,
-    "name": "Pilates Reformer"
-   },
-   "spots": {
-    "max": 15
-   },
-   "planTypesB2C": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "elevate-pilates"
-  },
-  {
    "id": 109925712,
    "title": "Mat - Active Stretching – Backbend Flow",
    "teacherName": "Sabrina I.",
@@ -24274,6 +24232,27 @@
    },
    "spots": {
     "max": 12
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "elevate-pilates"
+  },
+  {
+   "id": 109925726,
+   "title": "Reformer - Sculpt",
+   "teacherName": "Isabella D.",
+   "startDateTimeUTC": "2026-12-12T12:30:00+01:00",
+   "endDateTimeUTC": "2026-12-12T13:20:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 15
    },
    "planTypesB2C": [
     "M",
@@ -24307,7 +24286,7 @@
   {
    "id": 109925517,
    "title": "Spinning Pole Flow L2/3 (heels Opt.)",
-   "teacherName": "Francesca F.",
+   "teacherName": "Giovanni G.",
    "startDateTimeUTC": "2026-12-12T12:50:00+01:00",
    "endDateTimeUTC": "2026-12-12T13:50:00+01:00",
    "category": {
@@ -25166,7 +25145,7 @@
   {
    "id": 110023586,
    "title": "Hot Pilates",
-   "teacherName": "Darya",
+   "teacherName": "Pauli",
    "startDateTimeUTC": "2026-12-12T17:30:00+01:00",
    "endDateTimeUTC": "2026-12-12T18:20:00+01:00",
    "category": {
@@ -25204,27 +25183,6 @@
    ],
    "isPlusCheckin": false,
    "venue": "lyra-prenzlauerberg"
-  },
-  {
-   "id": 109882260,
-   "title": "ROFORM STUDIO 2",
-   "teacherName": "TBD",
-   "startDateTimeUTC": "2026-12-12T17:30:00+01:00",
-   "endDateTimeUTC": "2026-12-12T18:20:00+01:00",
-   "category": {
-    "id": 344,
-    "name": "Pilates Reformer"
-   },
-   "spots": {
-    "max": 15
-   },
-   "planTypesB2C": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "rostudios-berlin-prenzlauer-berg-studio-2"
   },
   {
    "id": 109927459,
@@ -25330,27 +25288,6 @@
    ],
    "isPlusCheckin": false,
    "venue": "halenow-prenzlauer-berg"
-  },
-  {
-   "id": 109882014,
-   "title": "ROFORM STUDIO 2",
-   "teacherName": "TBD",
-   "startDateTimeUTC": "2026-12-12T18:30:00+01:00",
-   "endDateTimeUTC": "2026-12-12T19:20:00+01:00",
-   "category": {
-    "id": 344,
-    "name": "Pilates Reformer"
-   },
-   "spots": {
-    "max": 15
-   },
-   "planTypesB2C": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "rostudios-berlin-prenzlauer-berg-studio-2"
   },
   {
    "id": 109927669,
@@ -25982,27 +25919,6 @@
    "venue": "asa-studio"
   },
   {
-   "id": 110346724,
-   "title": "Mat- Abs & Booty",
-   "teacherName": "Naima S.",
-   "startDateTimeUTC": "2026-12-13T10:00:00+01:00",
-   "endDateTimeUTC": "2026-12-13T10:50:00+01:00",
-   "category": {
-    "id": 4,
-    "name": "Pilates"
-   },
-   "spots": {
-    "max": 12
-   },
-   "planTypesB2C": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "elevate-pilates"
-  },
-  {
    "id": 109941692,
    "title": "Reformer - Sculpt",
    "teacherName": "Simona D.",
@@ -26014,6 +25930,27 @@
    },
    "spots": {
     "max": 15
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "elevate-pilates"
+  },
+  {
+   "id": 110346724,
+   "title": "Mat- Abs & Booty",
+   "teacherName": "Naima S.",
+   "startDateTimeUTC": "2026-12-13T10:00:00+01:00",
+   "endDateTimeUTC": "2026-12-13T10:50:00+01:00",
+   "category": {
+    "id": 4,
+    "name": "Pilates"
+   },
+   "spots": {
+    "max": 12
    },
    "planTypesB2C": [
     "M",
@@ -26987,7 +26924,7 @@
   {
    "id": 109944658,
    "title": "REFORMER Full Body | Beginner | DE",
-   "teacherName": "Maya D.",
+   "teacherName": "Feline V.",
    "startDateTimeUTC": "2026-12-13T13:00:00+01:00",
    "endDateTimeUTC": "2026-12-13T13:45:00+01:00",
    "category": {
@@ -27260,7 +27197,7 @@
   {
    "id": 109945121,
    "title": "REFORMER Full Body | Experienced | DE",
-   "teacherName": "Maya D.",
+   "teacherName": "Feline V.",
    "startDateTimeUTC": "2026-12-13T14:00:00+01:00",
    "endDateTimeUTC": "2026-12-13T14:45:00+01:00",
    "category": {
@@ -27887,27 +27824,6 @@
    "venue": "rostudios-berlin-prenzlauer-berg"
   },
   {
-   "id": 109947876,
-   "title": "Mat - Beginner",
-   "teacherName": "Diana S.",
-   "startDateTimeUTC": "2026-12-13T17:10:00+01:00",
-   "endDateTimeUTC": "2026-12-13T18:00:00+01:00",
-   "category": {
-    "id": 4,
-    "name": "Pilates"
-   },
-   "spots": {
-    "max": 12
-   },
-   "planTypesB2C": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "elevate-pilates"
-  },
-  {
    "id": 109947191,
    "title": "Reformer - Lower Body Sculpt (DE/EN)",
    "teacherName": "Bennay M.",
@@ -27919,6 +27835,27 @@
    },
    "spots": {
     "max": 15
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "elevate-pilates"
+  },
+  {
+   "id": 109947876,
+   "title": "Mat - Beginner",
+   "teacherName": "Lena W.",
+   "startDateTimeUTC": "2026-12-13T17:10:00+01:00",
+   "endDateTimeUTC": "2026-12-13T18:00:00+01:00",
+   "category": {
+    "id": 4,
+    "name": "Pilates"
+   },
+   "spots": {
+    "max": 12
    },
    "planTypesB2C": [
     "M",
@@ -28201,27 +28138,6 @@
    "venue": "halenow-prenzlauer-berg-pilates-reformer"
   },
   {
-   "id": 109948332,
-   "title": "Mat - Power Pilates",
-   "teacherName": "Diana S.",
-   "startDateTimeUTC": "2026-12-13T18:20:00+01:00",
-   "endDateTimeUTC": "2026-12-13T19:10:00+01:00",
-   "category": {
-    "id": 4,
-    "name": "Pilates"
-   },
-   "spots": {
-    "max": 12
-   },
-   "planTypesB2C": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "elevate-pilates"
-  },
-  {
    "id": 109947881,
    "title": "Reformer - Strength & Mobility (DE/EN)",
    "teacherName": "Bennay M.",
@@ -28233,6 +28149,27 @@
    },
    "spots": {
     "max": 15
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "elevate-pilates"
+  },
+  {
+   "id": 109948332,
+   "title": "Mat - Power Pilates",
+   "teacherName": "Lena W.",
+   "startDateTimeUTC": "2026-12-13T18:20:00+01:00",
+   "endDateTimeUTC": "2026-12-13T19:10:00+01:00",
+   "category": {
+    "id": 4,
+    "name": "Pilates"
+   },
+   "spots": {
+    "max": 12
    },
    "planTypesB2C": [
     "M",
@@ -28704,27 +28641,6 @@
    "venue": "hot-aura"
   },
   {
-   "id": 110015419,
-   "title": "Mat - Sculpt & Sweat",
-   "teacherName": "Naima S.",
-   "startDateTimeUTC": "2026-12-14T07:30:00+01:00",
-   "endDateTimeUTC": "2026-12-14T08:20:00+01:00",
-   "category": {
-    "id": 4,
-    "name": "Pilates"
-   },
-   "spots": {
-    "max": 12
-   },
-   "planTypesB2C": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "elevate-pilates"
-  },
-  {
    "id": 110015424,
    "title": "Reformer - Sculpt (DE/EN)",
    "teacherName": "Jill T.",
@@ -28736,6 +28652,27 @@
    },
    "spots": {
     "max": 15
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "elevate-pilates"
+  },
+  {
+   "id": 110015419,
+   "title": "Mat - Sculpt & Sweat",
+   "teacherName": "Naima S.",
+   "startDateTimeUTC": "2026-12-14T07:30:00+01:00",
+   "endDateTimeUTC": "2026-12-14T08:20:00+01:00",
+   "category": {
+    "id": 4,
+    "name": "Pilates"
+   },
+   "spots": {
+    "max": 12
    },
    "planTypesB2C": [
     "M",
@@ -28976,27 +28913,6 @@
    "venue": "berliner-pilates-prenzlauer-berg"
   },
   {
-   "id": 110016095,
-   "title": "Mat - Abs & Booty",
-   "teacherName": "Naima S.",
-   "startDateTimeUTC": "2026-12-14T08:30:00+01:00",
-   "endDateTimeUTC": "2026-12-14T09:20:00+01:00",
-   "category": {
-    "id": 4,
-    "name": "Pilates"
-   },
-   "spots": {
-    "max": 12
-   },
-   "planTypesB2C": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "elevate-pilates"
-  },
-  {
    "id": 110016092,
    "title": "Reformer - Intermediate",
    "teacherName": "Adela M.",
@@ -29008,6 +28924,27 @@
    },
    "spots": {
     "max": 15
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "elevate-pilates"
+  },
+  {
+   "id": 110016095,
+   "title": "Mat - Abs & Booty",
+   "teacherName": "Naima S.",
+   "startDateTimeUTC": "2026-12-14T08:30:00+01:00",
+   "endDateTimeUTC": "2026-12-14T09:20:00+01:00",
+   "category": {
+    "id": 4,
+    "name": "Pilates"
+   },
+   "spots": {
+    "max": 12
    },
    "planTypesB2C": [
     "M",
@@ -29383,7 +29320,7 @@
     "name": "Pilates Reformer"
    },
    "spots": {
-    "max": 3
+    "max": 6
    },
    "planTypesB2C": [
     "L",
@@ -29584,7 +29521,7 @@
   {
    "id": 110029479,
    "title": "REST. Blissful Yin Yoga & Soothing Soundscapes",
-   "teacherName": "Annette",
+   "teacherName": "Amelie",
    "startDateTimeUTC": "2026-12-14T10:30:00+01:00",
    "endDateTimeUTC": "2026-12-14T11:30:00+01:00",
    "category": {
@@ -31153,6 +31090,27 @@
    "venue": "lyra-prenzlauerberg"
   },
   {
+   "id": 110549388,
+   "title": "Pilates Spinefitter",
+   "teacherName": "Anja",
+   "startDateTimeUTC": "2026-12-14T17:30:00+01:00",
+   "endDateTimeUTC": "2026-12-14T18:25:00+01:00",
+   "category": {
+    "id": 4,
+    "name": "Pilates"
+   },
+   "spots": {
+    "max": 2
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "pilateslab-berlin-bodyinsight-anjak"
+  },
+  {
    "id": 109969945,
    "title": "ROFORM STUDIO 2",
    "teacherName": "Astrid",
@@ -31991,7 +31949,7 @@
   {
    "id": 110026733,
    "title": "Pole L3/4 · Spinning Intermediate",
-   "teacherName": "USC",
+   "teacherName": "Leonie V.",
    "startDateTimeUTC": "2026-12-14T19:20:00+01:00",
    "endDateTimeUTC": "2026-12-14T20:20:00+01:00",
    "category": {
@@ -32010,27 +31968,6 @@
    "venue": "boogaloo-tanzstudio"
   },
   {
-   "id": 110027640,
-   "title": "Mat - Sculpt & Sweat Pilates",
-   "teacherName": "Sabrina I.",
-   "startDateTimeUTC": "2026-12-14T19:30:00+01:00",
-   "endDateTimeUTC": "2026-12-14T20:20:00+01:00",
-   "category": {
-    "id": 4,
-    "name": "Pilates"
-   },
-   "spots": {
-    "max": 12
-   },
-   "planTypesB2C": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "elevate-pilates"
-  },
-  {
    "id": 110027639,
    "title": "Reformer - Beginner",
    "teacherName": "Oliwia D.",
@@ -32042,6 +31979,27 @@
    },
    "spots": {
     "max": 15
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "elevate-pilates"
+  },
+  {
+   "id": 110027640,
+   "title": "Mat - Sculpt & Sweat Pilates",
+   "teacherName": "Sabrina I.",
+   "startDateTimeUTC": "2026-12-14T19:30:00+01:00",
+   "endDateTimeUTC": "2026-12-14T20:20:00+01:00",
+   "category": {
+    "id": 4,
+    "name": "Pilates"
+   },
+   "spots": {
+    "max": 12
    },
    "planTypesB2C": [
     "M",
@@ -32431,7 +32389,7 @@
   {
    "id": 110028064,
    "title": "Pole L1 - Beginners",
-   "teacherName": "USC",
+   "teacherName": "Leonie V.",
    "startDateTimeUTC": "2026-12-14T20:30:00+01:00",
    "endDateTimeUTC": "2026-12-14T21:30:00+01:00",
    "category": {
@@ -33099,27 +33057,6 @@
    "venue": "good-moves-studio"
   },
   {
-   "id": 110042560,
-   "title": "Reformer - Abs & Booty",
-   "teacherName": "Kyra J.",
-   "startDateTimeUTC": "2026-12-15T08:30:00+01:00",
-   "endDateTimeUTC": "2026-12-15T09:20:00+01:00",
-   "category": {
-    "id": 344,
-    "name": "Pilates Reformer"
-   },
-   "spots": {
-    "max": 15
-   },
-   "planTypesB2C": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "elevate-pilates"
-  },
-  {
    "id": 110042567,
    "title": "Mat - Sculpt & Sweat Pilates",
    "teacherName": "Diana S.",
@@ -33131,6 +33068,27 @@
    },
    "spots": {
     "max": 12
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "elevate-pilates"
+  },
+  {
+   "id": 110042560,
+   "title": "Reformer - Abs & Booty",
+   "teacherName": "Kyra J.",
+   "startDateTimeUTC": "2026-12-15T08:30:00+01:00",
+   "endDateTimeUTC": "2026-12-15T09:20:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 15
    },
    "planTypesB2C": [
     "M",
@@ -35091,7 +35049,7 @@
   {
    "id": 110066341,
    "title": "Reformer + Weights",
-   "teacherName": "",
+   "teacherName": "Emma R.",
    "startDateTimeUTC": "2026-12-15T17:15:00+01:00",
    "endDateTimeUTC": "2026-12-15T18:15:00+01:00",
    "category": {
@@ -35256,27 +35214,6 @@
    "venue": "holmes-place-boutique"
   },
   {
-   "id": 110067682,
-   "title": "Commercial (Beginner)",
-   "teacherName": "Laura",
-   "startDateTimeUTC": "2026-12-15T18:00:00+01:00",
-   "endDateTimeUTC": "2026-12-15T19:00:00+01:00",
-   "category": {
-    "id": 7,
-    "name": "Dance"
-   },
-   "spots": {
-    "max": 15
-   },
-   "planTypesB2C": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "24535"
-  },
-  {
    "id": 110067780,
    "title": "Female Choreo (Beginner) ü30",
    "teacherName": "Cheyenne",
@@ -35288,6 +35225,27 @@
    },
    "spots": {
     "max": 10
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "24535"
+  },
+  {
+   "id": 110067682,
+   "title": "Commercial (Beginner)",
+   "teacherName": "Laura",
+   "startDateTimeUTC": "2026-12-15T18:00:00+01:00",
+   "endDateTimeUTC": "2026-12-15T19:00:00+01:00",
+   "category": {
+    "id": 7,
+    "name": "Dance"
+   },
+   "spots": {
+    "max": 15
    },
    "planTypesB2C": [
     "M",
@@ -35510,7 +35468,7 @@
   {
    "id": 110092133,
    "title": "Contemporary Pilates - Core & Sculpt (EN)",
-   "teacherName": "Anna",
+   "teacherName": "Haley",
    "startDateTimeUTC": "2026-12-15T18:00:00+01:00",
    "endDateTimeUTC": "2026-12-15T18:45:00+01:00",
    "category": {
@@ -35632,27 +35590,6 @@
    "venue": "halenow-prenzlauer-berg-pilates-reformer"
   },
   {
-   "id": 110056523,
-   "title": "Reformer - Sculpt",
-   "teacherName": "Shirin S.",
-   "startDateTimeUTC": "2026-12-15T18:20:00+01:00",
-   "endDateTimeUTC": "2026-12-15T19:10:00+01:00",
-   "category": {
-    "id": 344,
-    "name": "Pilates Reformer"
-   },
-   "spots": {
-    "max": 15
-   },
-   "planTypesB2C": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "elevate-pilates"
-  },
-  {
    "id": 110057894,
    "title": "Mat - Beginner",
    "teacherName": "Margarita I.",
@@ -35674,9 +35611,30 @@
    "venue": "elevate-pilates"
   },
   {
+   "id": 110056523,
+   "title": "Reformer - Sculpt",
+   "teacherName": "Shirin S.",
+   "startDateTimeUTC": "2026-12-15T18:20:00+01:00",
+   "endDateTimeUTC": "2026-12-15T19:10:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 15
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "elevate-pilates"
+  },
+  {
    "id": 110066266,
    "title": "Reformer Evolution",
-   "teacherName": "",
+   "teacherName": "Emma R.",
    "startDateTimeUTC": "2026-12-15T18:30:00+01:00",
    "endDateTimeUTC": "2026-12-15T19:30:00+01:00",
    "category": {
@@ -35797,6 +35755,27 @@
    ],
    "isPlusCheckin": false,
    "venue": "studio-berlin"
+  },
+  {
+   "id": 110549387,
+   "title": "Pilates - stark und beweglich (kl. Gewichte)",
+   "teacherName": "Nadine",
+   "startDateTimeUTC": "2026-12-15T18:40:00+01:00",
+   "endDateTimeUTC": "2026-12-15T19:30:00+01:00",
+   "category": {
+    "id": 4,
+    "name": "Pilates"
+   },
+   "spots": {
+    "max": 5
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "pilateslab-berlin-bodyinsight-anjak"
   },
   {
    "id": 110059994,
@@ -36341,6 +36320,27 @@
    ],
    "isPlusCheckin": false,
    "venue": "holmes-place-boutique"
+  },
+  {
+   "id": 110549386,
+   "title": "Pilates Kleingeräte",
+   "teacherName": "Nadine",
+   "startDateTimeUTC": "2026-12-15T19:45:00+01:00",
+   "endDateTimeUTC": "2026-12-15T20:40:00+01:00",
+   "category": {
+    "id": 4,
+    "name": "Pilates"
+   },
+   "spots": {
+    "max": 4
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "pilateslab-berlin-bodyinsight-anjak"
   },
   {
    "id": 110057779,
@@ -39965,27 +39965,6 @@
    "venue": "halenow-prenzlauer-berg-pilates-reformer"
   },
   {
-   "id": 110136710,
-   "title": "Pole L1 Beginner+",
-   "teacherName": "Giovanni G.",
-   "startDateTimeUTC": "2026-12-16T18:15:00+01:00",
-   "endDateTimeUTC": "2026-12-16T19:15:00+01:00",
-   "category": {
-    "id": 135,
-    "name": "Pole Dance"
-   },
-   "spots": {
-    "max": 13
-   },
-   "planTypesB2C": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "lyra"
-  },
-  {
    "id": 110136723,
    "title": "Brazilian Funk (Twerk)",
    "teacherName": "Afperez V.",
@@ -39997,6 +39976,27 @@
    },
    "spots": {
     "max": 10
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "lyra"
+  },
+  {
+   "id": 110136710,
+   "title": "Pole L1 Beginner+",
+   "teacherName": "Giovanni G.",
+   "startDateTimeUTC": "2026-12-16T18:15:00+01:00",
+   "endDateTimeUTC": "2026-12-16T19:15:00+01:00",
+   "category": {
+    "id": 135,
+    "name": "Pole Dance"
+   },
+   "spots": {
+    "max": 13
    },
    "planTypesB2C": [
     "M",
@@ -40301,8 +40301,8 @@
    "venue": "laudace-studio"
   },
   {
-   "id": 110148367,
-   "title": "Heels Dance - Beginner",
+   "id": 110148422,
+   "title": "Heels Technique - open level",
    "teacherName": "Juliane M.",
    "startDateTimeUTC": "2026-12-16T19:00:00+01:00",
    "endDateTimeUTC": "2026-12-16T20:00:00+01:00",
@@ -40322,8 +40322,8 @@
    "venue": "lunatix-dance-base-east-side-mall-1"
   },
   {
-   "id": 110148422,
-   "title": "Heels Technique - open level",
+   "id": 110148367,
+   "title": "Heels Dance - Beginner",
    "teacherName": "Juliane M.",
    "startDateTimeUTC": "2026-12-16T19:00:00+01:00",
    "endDateTimeUTC": "2026-12-16T20:00:00+01:00",
@@ -40761,27 +40761,6 @@
    "venue": "laudace-studio"
   },
   {
-   "id": 110148517,
-   "title": "Frame Up - Beginner",
-   "teacherName": "Maya B.",
-   "startDateTimeUTC": "2026-12-16T20:00:00+01:00",
-   "endDateTimeUTC": "2026-12-16T21:00:00+01:00",
-   "category": {
-    "id": 7,
-    "name": "Dance"
-   },
-   "spots": {
-    "max": 20
-   },
-   "planTypesB2C": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "lunatix-dance-base-east-side-mall-1"
-  },
-  {
    "id": 110148446,
    "title": "Heels Dance - Beginner",
    "teacherName": "Juliane M.",
@@ -40793,6 +40772,27 @@
    },
    "spots": {
     "max": 15
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "lunatix-dance-base-east-side-mall-1"
+  },
+  {
+   "id": 110148517,
+   "title": "Frame Up - Beginner",
+   "teacherName": "Maya B.",
+   "startDateTimeUTC": "2026-12-16T20:00:00+01:00",
+   "endDateTimeUTC": "2026-12-16T21:00:00+01:00",
+   "category": {
+    "id": 7,
+    "name": "Dance"
+   },
+   "spots": {
+    "max": 20
    },
    "planTypesB2C": [
     "M",
@@ -41265,27 +41265,6 @@
    "venue": "good-moves-studio"
   },
   {
-   "id": 110201278,
-   "title": "Reformer - Pilates for Runners (DE/EN)",
-   "teacherName": "Lara F.",
-   "startDateTimeUTC": "2026-12-17T07:30:00+01:00",
-   "endDateTimeUTC": "2026-12-17T08:20:00+01:00",
-   "category": {
-    "id": 344,
-    "name": "Pilates Reformer"
-   },
-   "spots": {
-    "max": 15
-   },
-   "planTypesB2C": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "elevate-pilates"
-  },
-  {
    "id": 110201280,
    "title": "Mat - Sculpt & Sweat",
    "teacherName": "Sabrina I.",
@@ -41297,6 +41276,27 @@
    },
    "spots": {
     "max": 12
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "elevate-pilates"
+  },
+  {
+   "id": 110201278,
+   "title": "Reformer - Pilates for Runners (DE/EN)",
+   "teacherName": "Lara F.",
+   "startDateTimeUTC": "2026-12-17T07:30:00+01:00",
+   "endDateTimeUTC": "2026-12-17T08:20:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 15
    },
    "planTypesB2C": [
     "M",
@@ -42519,26 +42519,6 @@
    "venue": "via-pilates-pilates-reformer"
   },
   {
-   "id": 110219302,
-   "title": "Reformer Evolution",
-   "teacherName": "Maria B.",
-   "startDateTimeUTC": "2026-12-17T12:30:00+01:00",
-   "endDateTimeUTC": "2026-12-17T13:30:00+01:00",
-   "category": {
-    "id": 344,
-    "name": "Pilates Reformer"
-   },
-   "spots": {
-    "max": 3
-   },
-   "planTypesB2C": [
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "berliner-pilates-prenzlauer-berg"
-  },
-  {
    "id": 110205306,
    "title": "PILATES.NOW Flow EN",
    "teacherName": "Tilda E.",
@@ -42852,26 +42832,6 @@
    ],
    "isPlusCheckin": false,
    "venue": "rostudios-berlin-prenzlauer-berg-studio-2"
-  },
-  {
-   "id": 110219349,
-   "title": "Reformer Foundation",
-   "teacherName": "Maria B.",
-   "startDateTimeUTC": "2026-12-17T13:45:00+01:00",
-   "endDateTimeUTC": "2026-12-17T14:45:00+01:00",
-   "category": {
-    "id": 344,
-    "name": "Pilates Reformer"
-   },
-   "spots": {
-    "max": 3
-   },
-   "planTypesB2C": [
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "berliner-pilates-prenzlauer-berg"
   },
   {
    "id": 110205809,
@@ -44003,27 +43963,6 @@
    "venue": "halenow-prenzlauer-berg-pilates-reformer"
   },
   {
-   "id": 110210462,
-   "title": "Barre - Power",
-   "teacherName": "Olga G.",
-   "startDateTimeUTC": "2026-12-17T18:20:00+01:00",
-   "endDateTimeUTC": "2026-12-17T19:10:00+01:00",
-   "category": {
-    "id": 1378,
-    "name": "Barre"
-   },
-   "spots": {
-    "max": 12
-   },
-   "planTypesB2C": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "elevate-pilates"
-  },
-  {
    "id": 110210438,
    "title": "Reformer - Beginner",
    "teacherName": "Martina A.",
@@ -44035,6 +43974,27 @@
    },
    "spots": {
     "max": 15
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "elevate-pilates"
+  },
+  {
+   "id": 110210462,
+   "title": "Barre - Power",
+   "teacherName": "Olga G.",
+   "startDateTimeUTC": "2026-12-17T18:20:00+01:00",
+   "endDateTimeUTC": "2026-12-17T19:10:00+01:00",
+   "category": {
+    "id": 1378,
+    "name": "Barre"
+   },
+   "spots": {
+    "max": 12
    },
    "planTypesB2C": [
     "M",
@@ -44318,27 +44278,6 @@
    "venue": "laudace-studio"
   },
   {
-   "id": 110215259,
-   "title": "Hip Hop Adults - Beginner",
-   "teacherName": "Ray",
-   "startDateTimeUTC": "2026-12-17T19:00:00+01:00",
-   "endDateTimeUTC": "2026-12-17T20:00:00+01:00",
-   "category": {
-    "id": 7,
-    "name": "Dance"
-   },
-   "spots": {
-    "max": 20
-   },
-   "planTypesB2C": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "lunatix-dance-base-east-side-mall-1"
-  },
-  {
    "id": 110215245,
    "title": "Choreography - Beginner",
    "teacherName": "Melisa K.",
@@ -44350,6 +44289,27 @@
    },
    "spots": {
     "max": 15
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "lunatix-dance-base-east-side-mall-1"
+  },
+  {
+   "id": 110215259,
+   "title": "Hip Hop Adults - Beginner",
+   "teacherName": "Ray",
+   "startDateTimeUTC": "2026-12-17T19:00:00+01:00",
+   "endDateTimeUTC": "2026-12-17T20:00:00+01:00",
+   "category": {
+    "id": 7,
+    "name": "Dance"
+   },
+   "spots": {
+    "max": 20
    },
    "planTypesB2C": [
     "M",
@@ -45282,27 +45242,6 @@
    "venue": "berliner-pilates-prenzlauer-berg"
   },
   {
-   "id": 110247490,
-   "title": "Mat - Female Only",
-   "teacherName": "Debi F.",
-   "startDateTimeUTC": "2026-12-18T08:00:00+01:00",
-   "endDateTimeUTC": "2026-12-18T08:50:00+01:00",
-   "category": {
-    "id": 4,
-    "name": "Pilates"
-   },
-   "spots": {
-    "max": 12
-   },
-   "planTypesB2C": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "elevate-pilates"
-  },
-  {
    "id": 110247475,
    "title": "Reformer - Sculpt",
    "teacherName": "Rani B.",
@@ -45314,6 +45253,27 @@
    },
    "spots": {
     "max": 15
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "elevate-pilates"
+  },
+  {
+   "id": 110247490,
+   "title": "Mat - Female Only",
+   "teacherName": "Debi F.",
+   "startDateTimeUTC": "2026-12-18T08:00:00+01:00",
+   "endDateTimeUTC": "2026-12-18T08:50:00+01:00",
+   "category": {
+    "id": 4,
+    "name": "Pilates"
+   },
+   "spots": {
+    "max": 12
    },
    "planTypesB2C": [
     "M",
@@ -48065,27 +48025,6 @@
    "venue": "casa-flow"
   },
   {
-   "id": 110255592,
-   "title": "Reformer - Upper Body Sculpt",
-   "teacherName": "Bennay M.",
-   "startDateTimeUTC": "2026-12-18T18:00:00+01:00",
-   "endDateTimeUTC": "2026-12-18T18:50:00+01:00",
-   "category": {
-    "id": 344,
-    "name": "Pilates Reformer"
-   },
-   "spots": {
-    "max": 15
-   },
-   "planTypesB2C": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "elevate-pilates"
-  },
-  {
    "id": 110255587,
    "title": "Mat - Abs & Booty",
    "teacherName": "Lena W.",
@@ -48097,6 +48036,27 @@
    },
    "spots": {
     "max": 12
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "elevate-pilates"
+  },
+  {
+   "id": 110255592,
+   "title": "Reformer - Upper Body Sculpt",
+   "teacherName": "Bennay M.",
+   "startDateTimeUTC": "2026-12-18T18:00:00+01:00",
+   "endDateTimeUTC": "2026-12-18T18:50:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 15
    },
    "planTypesB2C": [
     "M",
@@ -50691,7 +50651,7 @@
     "name": "Pilates Reformer"
    },
    "spots": {
-    "max": 19
+    "max": 16
    },
    "planTypesB2C": [
     "M",
@@ -54576,7 +54536,7 @@
   {
    "id": 110350433,
    "title": "REST. Yin & Sound Evening Alchemy",
-   "teacherName": "Christine",
+   "teacherName": "Carolina",
    "startDateTimeUTC": "2026-12-20T17:30:00+01:00",
    "endDateTimeUTC": "2026-12-20T18:30:00+01:00",
    "category": {
@@ -55202,27 +55162,6 @@
    "venue": "hot-aura"
   },
   {
-   "id": 110387541,
-   "title": "Mat - Sculpt & Sweat",
-   "teacherName": "Naima S.",
-   "startDateTimeUTC": "2026-12-21T07:30:00+01:00",
-   "endDateTimeUTC": "2026-12-21T08:20:00+01:00",
-   "category": {
-    "id": 4,
-    "name": "Pilates"
-   },
-   "spots": {
-    "max": 12
-   },
-   "planTypesB2C": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "elevate-pilates"
-  },
-  {
    "id": 110387557,
    "title": "Reformer - Sculpt (DE/EN)",
    "teacherName": "Jill T.",
@@ -55234,6 +55173,27 @@
    },
    "spots": {
     "max": 15
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "elevate-pilates"
+  },
+  {
+   "id": 110387541,
+   "title": "Mat - Sculpt & Sweat",
+   "teacherName": "Naima S.",
+   "startDateTimeUTC": "2026-12-21T07:30:00+01:00",
+   "endDateTimeUTC": "2026-12-21T08:20:00+01:00",
+   "category": {
+    "id": 4,
+    "name": "Pilates"
+   },
+   "spots": {
+    "max": 12
    },
    "planTypesB2C": [
     "M",
@@ -55309,7 +55269,7 @@
   {
    "id": 110405462,
    "title": "Mat Pilates",
-   "teacherName": "Lily",
+   "teacherName": "Aleksandra",
    "startDateTimeUTC": "2026-12-21T08:00:00+01:00",
    "endDateTimeUTC": "2026-12-21T08:45:00+01:00",
    "category": {
@@ -55580,7 +55540,7 @@
   {
    "id": 110405447,
    "title": "Mat Pilates",
-   "teacherName": "Lily",
+   "teacherName": "Aleksandra",
    "startDateTimeUTC": "2026-12-21T09:00:00+01:00",
    "endDateTimeUTC": "2026-12-21T09:45:00+01:00",
    "category": {
@@ -55766,27 +55726,6 @@
    "venue": "mysenses"
   },
   {
-   "id": 110389379,
-   "title": "Reformer - Sculpt",
-   "teacherName": "Kyra J.",
-   "startDateTimeUTC": "2026-12-21T09:30:00+01:00",
-   "endDateTimeUTC": "2026-12-21T10:20:00+01:00",
-   "category": {
-    "id": 344,
-    "name": "Pilates Reformer"
-   },
-   "spots": {
-    "max": 15
-   },
-   "planTypesB2C": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "elevate-pilates"
-  },
-  {
    "id": 110389378,
    "title": "Barre - R'n'B Hip Hop Floor Barre",
    "teacherName": "Naima S.",
@@ -55798,6 +55737,27 @@
    },
    "spots": {
     "max": 12
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "elevate-pilates"
+  },
+  {
+   "id": 110389379,
+   "title": "Reformer - Sculpt",
+   "teacherName": "Kyra J.",
+   "startDateTimeUTC": "2026-12-21T09:30:00+01:00",
+   "endDateTimeUTC": "2026-12-21T10:20:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 15
    },
    "planTypesB2C": [
     "M",
@@ -57817,27 +57777,6 @@
    "venue": "halenow-prenzlauer-berg-pilates-reformer"
   },
   {
-   "id": 110398161,
-   "title": "Mat - Beginner",
-   "teacherName": "Sabrina I.",
-   "startDateTimeUTC": "2026-12-21T18:20:00+01:00",
-   "endDateTimeUTC": "2026-12-21T19:10:00+01:00",
-   "category": {
-    "id": 4,
-    "name": "Pilates"
-   },
-   "spots": {
-    "max": 12
-   },
-   "planTypesB2C": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "elevate-pilates"
-  },
-  {
    "id": 110398180,
    "title": "Reformer - Sculpt",
    "teacherName": "Oliwia D.",
@@ -57849,6 +57788,27 @@
    },
    "spots": {
     "max": 15
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "elevate-pilates"
+  },
+  {
+   "id": 110398161,
+   "title": "Mat - Beginner",
+   "teacherName": "Sabrina I.",
+   "startDateTimeUTC": "2026-12-21T18:20:00+01:00",
+   "endDateTimeUTC": "2026-12-21T19:10:00+01:00",
+   "category": {
+    "id": 4,
+    "name": "Pilates"
+   },
+   "spots": {
+    "max": 12
    },
    "planTypesB2C": [
     "M",
@@ -58109,27 +58069,6 @@
    "venue": "laudace-studio"
   },
   {
-   "id": 110402285,
-   "title": "Commercial Jazz - Beginner/Intermediate",
-   "teacherName": "Amy",
-   "startDateTimeUTC": "2026-12-21T19:00:00+01:00",
-   "endDateTimeUTC": "2026-12-21T20:00:00+01:00",
-   "category": {
-    "id": 7,
-    "name": "Dance"
-   },
-   "spots": {
-    "max": 15
-   },
-   "planTypesB2C": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "lunatix-dance-base-east-side-mall-1"
-  },
-  {
    "id": 110402299,
    "title": "High Heels - Beginner",
    "teacherName": "Chantel B.",
@@ -58141,6 +58080,27 @@
    },
    "spots": {
     "max": 20
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "lunatix-dance-base-east-side-mall-1"
+  },
+  {
+   "id": 110402285,
+   "title": "Commercial Jazz - Beginner/Intermediate",
+   "teacherName": "Amy",
+   "startDateTimeUTC": "2026-12-21T19:00:00+01:00",
+   "endDateTimeUTC": "2026-12-21T20:00:00+01:00",
+   "category": {
+    "id": 7,
+    "name": "Dance"
+   },
+   "spots": {
+    "max": 15
    },
    "planTypesB2C": [
     "M",
@@ -58298,27 +58258,6 @@
    "venue": "boogaloo-tanzstudio"
   },
   {
-   "id": 110399659,
-   "title": "Reformer - Beginner",
-   "teacherName": "Oliwia D.",
-   "startDateTimeUTC": "2026-12-21T19:30:00+01:00",
-   "endDateTimeUTC": "2026-12-21T20:20:00+01:00",
-   "category": {
-    "id": 344,
-    "name": "Pilates Reformer"
-   },
-   "spots": {
-    "max": 15
-   },
-   "planTypesB2C": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "elevate-pilates"
-  },
-  {
    "id": 110399707,
    "title": "Mat - Sculpt & Sweat Pilates",
    "teacherName": "Sabrina I.",
@@ -58330,6 +58269,27 @@
    },
    "spots": {
     "max": 12
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "elevate-pilates"
+  },
+  {
+   "id": 110399659,
+   "title": "Reformer - Beginner",
+   "teacherName": "Oliwia D.",
+   "startDateTimeUTC": "2026-12-21T19:30:00+01:00",
+   "endDateTimeUTC": "2026-12-21T20:20:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 15
    },
    "planTypesB2C": [
     "M",
@@ -61291,27 +61251,6 @@
    "venue": "holmes-place-boutique"
   },
   {
-   "id": 110458905,
-   "title": "Commercial (Beginner)",
-   "teacherName": "Laura",
-   "startDateTimeUTC": "2026-12-22T18:00:00+01:00",
-   "endDateTimeUTC": "2026-12-22T19:00:00+01:00",
-   "category": {
-    "id": 7,
-    "name": "Dance"
-   },
-   "spots": {
-    "max": 15
-   },
-   "planTypesB2C": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "24535"
-  },
-  {
    "id": 110457624,
    "title": "Female Choreo (Beginner) ü30",
    "teacherName": "Cheyenne",
@@ -61323,6 +61262,27 @@
    },
    "spots": {
     "max": 10
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "24535"
+  },
+  {
+   "id": 110458905,
+   "title": "Commercial (Beginner)",
+   "teacherName": "Laura",
+   "startDateTimeUTC": "2026-12-22T18:00:00+01:00",
+   "endDateTimeUTC": "2026-12-22T19:00:00+01:00",
+   "category": {
+    "id": 7,
+    "name": "Dance"
+   },
+   "spots": {
+    "max": 15
    },
    "planTypesB2C": [
     "M",
@@ -61545,7 +61505,7 @@
   {
    "id": 110459204,
    "title": "Contemporary Pilates - Core & Sculpt (EN)",
-   "teacherName": "Michelle",
+   "teacherName": "Haley",
    "startDateTimeUTC": "2026-12-22T18:00:00+01:00",
    "endDateTimeUTC": "2026-12-22T18:45:00+01:00",
    "category": {
@@ -62881,6 +62841,27 @@
    "venue": "holmes-place-boutique"
   },
   {
+   "id": 110577350,
+   "title": "Hot Pilates",
+   "teacherName": "Vanessa G.",
+   "startDateTimeUTC": "2026-12-23T07:30:00+01:00",
+   "endDateTimeUTC": "2026-12-23T08:20:00+01:00",
+   "category": {
+    "id": 4,
+    "name": "Pilates"
+   },
+   "spots": {
+    "max": 18
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "hot-aura"
+  },
+  {
    "id": 110502860,
    "title": "Pilates (EN)",
    "teacherName": "Despina M.",
@@ -62944,27 +62925,6 @@
    "venue": "asa-studio"
   },
   {
-   "id": 110486881,
-   "title": "Mat - Abs & Booty",
-   "teacherName": "Andreia T.",
-   "startDateTimeUTC": "2026-12-23T08:00:00+01:00",
-   "endDateTimeUTC": "2026-12-23T08:50:00+01:00",
-   "category": {
-    "id": 4,
-    "name": "Pilates"
-   },
-   "spots": {
-    "max": 12
-   },
-   "planTypesB2C": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "elevate-pilates"
-  },
-  {
    "id": 110486886,
    "title": "Reformer - Sculpt",
    "teacherName": "Kyra J.",
@@ -62976,6 +62936,27 @@
    },
    "spots": {
     "max": 15
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "elevate-pilates"
+  },
+  {
+   "id": 110486881,
+   "title": "Mat - Abs & Booty",
+   "teacherName": "Andreia T.",
+   "startDateTimeUTC": "2026-12-23T08:00:00+01:00",
+   "endDateTimeUTC": "2026-12-23T08:50:00+01:00",
+   "category": {
+    "id": 4,
+    "name": "Pilates"
+   },
+   "spots": {
+    "max": 12
    },
    "planTypesB2C": [
     "M",
@@ -63152,6 +63133,27 @@
    "venue": "via-pilates-pilates-reformer"
   },
   {
+   "id": 110577699,
+   "title": "Hot Sculpt",
+   "teacherName": "Vanessa G.",
+   "startDateTimeUTC": "2026-12-23T08:40:00+01:00",
+   "endDateTimeUTC": "2026-12-23T09:30:00+01:00",
+   "category": {
+    "id": 1,
+    "name": "Fitness"
+   },
+   "spots": {
+    "max": 18
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "hot-aura"
+  },
+  {
    "id": 110502845,
    "title": "Barre",
    "teacherName": "",
@@ -63215,27 +63217,6 @@
    "venue": "berlin-movement-lab"
   },
   {
-   "id": 110488496,
-   "title": "Mat - Sculpt & Sweat Pilates",
-   "teacherName": "Andreia T.",
-   "startDateTimeUTC": "2026-12-23T09:00:00+01:00",
-   "endDateTimeUTC": "2026-12-23T09:50:00+01:00",
-   "category": {
-    "id": 4,
-    "name": "Pilates"
-   },
-   "spots": {
-    "max": 12
-   },
-   "planTypesB2C": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "elevate-pilates"
-  },
-  {
    "id": 110487615,
    "title": "Reformer - Intermediate",
    "teacherName": "Kyra J.",
@@ -63247,6 +63228,27 @@
    },
    "spots": {
     "max": 15
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "elevate-pilates"
+  },
+  {
+   "id": 110488496,
+   "title": "Mat - Sculpt & Sweat Pilates",
+   "teacherName": "Andreia T.",
+   "startDateTimeUTC": "2026-12-23T09:00:00+01:00",
+   "endDateTimeUTC": "2026-12-23T09:50:00+01:00",
+   "category": {
+    "id": 4,
+    "name": "Pilates"
+   },
+   "spots": {
+    "max": 12
    },
    "planTypesB2C": [
     "M",
@@ -63656,6 +63658,27 @@
    "venue": "asa-studio"
   },
   {
+   "id": 110578802,
+   "title": "Hot Sculpt",
+   "teacherName": "Pauli",
+   "startDateTimeUTC": "2026-12-23T11:00:00+01:00",
+   "endDateTimeUTC": "2026-12-23T11:50:00+01:00",
+   "category": {
+    "id": 1,
+    "name": "Fitness"
+   },
+   "spots": {
+    "max": 18
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "hot-aura"
+  },
+  {
    "id": 110489147,
    "title": "Reformer Pilates Session",
    "teacherName": "Your C.",
@@ -64013,6 +64036,27 @@
    "venue": "holmes-place-boutique"
   },
   {
+   "id": 110579901,
+   "title": "Hot Pilates",
+   "teacherName": "Liza M.",
+   "startDateTimeUTC": "2026-12-23T12:30:00+01:00",
+   "endDateTimeUTC": "2026-12-23T13:20:00+01:00",
+   "category": {
+    "id": 4,
+    "name": "Pilates"
+   },
+   "spots": {
+    "max": 18
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "hot-aura"
+  },
+  {
    "id": 110459838,
    "title": "ROFORM STUDIO 2",
    "teacherName": "Paola",
@@ -64076,27 +64120,6 @@
    "venue": "asa-studio"
   },
   {
-   "id": 110490688,
-   "title": "Reformer - Intermediate (Female Only)",
-   "teacherName": "Martina A.",
-   "startDateTimeUTC": "2026-12-23T13:00:00+01:00",
-   "endDateTimeUTC": "2026-12-23T13:50:00+01:00",
-   "category": {
-    "id": 344,
-    "name": "Pilates Reformer"
-   },
-   "spots": {
-    "max": 15
-   },
-   "planTypesB2C": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "elevate-pilates"
-  },
-  {
    "id": 110490681,
    "title": "Barre - Power",
    "teacherName": "Olga G.",
@@ -64108,6 +64131,27 @@
    },
    "spots": {
     "max": 12
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "elevate-pilates"
+  },
+  {
+   "id": 110490688,
+   "title": "Reformer - Intermediate (Female Only)",
+   "teacherName": "Martina A.",
+   "startDateTimeUTC": "2026-12-23T13:00:00+01:00",
+   "endDateTimeUTC": "2026-12-23T13:50:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 15
    },
    "planTypesB2C": [
     "M",
@@ -64242,6 +64286,27 @@
    ],
    "isPlusCheckin": false,
    "venue": "lyra"
+  },
+  {
+   "id": 110580892,
+   "title": "Hot Sculpt",
+   "teacherName": "Liza M.",
+   "startDateTimeUTC": "2026-12-23T14:00:00+01:00",
+   "endDateTimeUTC": "2026-12-23T14:50:00+01:00",
+   "category": {
+    "id": 1,
+    "name": "Fitness"
+   },
+   "spots": {
+    "max": 18
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "hot-aura"
   },
   {
    "id": 110491157,
@@ -64600,6 +64665,27 @@
    "venue": "halenow-prenzlauer-berg"
   },
   {
+   "id": 110581657,
+   "title": "Hot Pilates",
+   "teacherName": "Vanessa G.",
+   "startDateTimeUTC": "2026-12-23T16:00:00+01:00",
+   "endDateTimeUTC": "2026-12-23T16:50:00+01:00",
+   "category": {
+    "id": 4,
+    "name": "Pilates"
+   },
+   "spots": {
+    "max": 18
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "hot-aura"
+  },
+  {
    "id": 110491949,
    "title": "Reformer Pilates Session",
    "teacherName": "Your C.",
@@ -64745,27 +64831,6 @@
    ],
    "isPlusCheckin": false,
    "venue": "holmes-place-boutique"
-  },
-  {
-   "id": 110501299,
-   "title": "Female Choreo (Beginner / Intermediate)",
-   "teacherName": "Cheyenne",
-   "startDateTimeUTC": "2026-12-23T17:00:00+01:00",
-   "endDateTimeUTC": "2026-12-23T18:00:00+01:00",
-   "category": {
-    "id": 7,
-    "name": "Dance"
-   },
-   "spots": {
-    "max": 15
-   },
-   "planTypesB2C": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "24535"
   },
   {
    "id": 110502826,
@@ -64956,27 +65021,6 @@
    "venue": "studio-berlin"
   },
   {
-   "id": 110495213,
-   "title": "Reformer - Intermediate",
-   "teacherName": "Leah M.",
-   "startDateTimeUTC": "2026-12-23T17:10:00+01:00",
-   "endDateTimeUTC": "2026-12-23T18:00:00+01:00",
-   "category": {
-    "id": 344,
-    "name": "Pilates Reformer"
-   },
-   "spots": {
-    "max": 15
-   },
-   "planTypesB2C": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "elevate-pilates"
-  },
-  {
    "id": 110496837,
    "title": "Mat - Strength",
    "teacherName": "Margarita I.",
@@ -64988,6 +65032,27 @@
    },
    "spots": {
     "max": 12
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "elevate-pilates"
+  },
+  {
+   "id": 110495213,
+   "title": "Reformer - Intermediate",
+   "teacherName": "Leah M.",
+   "startDateTimeUTC": "2026-12-23T17:10:00+01:00",
+   "endDateTimeUTC": "2026-12-23T18:00:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 15
    },
    "planTypesB2C": [
     "M",
@@ -65038,6 +65103,27 @@
    ],
    "isPlusCheckin": false,
    "venue": "halenow-prenzlauer-berg"
+  },
+  {
+   "id": 110582563,
+   "title": "Hot Pilates",
+   "teacherName": "Joanne S.",
+   "startDateTimeUTC": "2026-12-23T17:30:00+01:00",
+   "endDateTimeUTC": "2026-12-23T18:20:00+01:00",
+   "category": {
+    "id": 4,
+    "name": "Pilates"
+   },
+   "spots": {
+    "max": 18
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "hot-aura"
   },
   {
    "id": 110459439,
@@ -65101,27 +65187,6 @@
    ],
    "isPlusCheckin": false,
    "venue": "holmes-place-boutique"
-  },
-  {
-   "id": 110501337,
-   "title": "Twerk‘n blast (Open Level)",
-   "teacherName": "Pauline",
-   "startDateTimeUTC": "2026-12-23T18:00:00+01:00",
-   "endDateTimeUTC": "2026-12-23T19:00:00+01:00",
-   "category": {
-    "id": 7,
-    "name": "Dance"
-   },
-   "spots": {
-    "max": 15
-   },
-   "planTypesB2C": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "24535"
   },
   {
    "id": 110502786,
@@ -65501,17 +65566,17 @@
    "venue": "holmes-place-boutique"
   },
   {
-   "id": 110501291,
-   "title": "Heels Choreo (Beginner)",
-   "teacherName": "Charly",
-   "startDateTimeUTC": "2026-12-23T19:00:00+01:00",
-   "endDateTimeUTC": "2026-12-23T20:00:00+01:00",
+   "id": 110583096,
+   "title": "Hot Pilates",
+   "teacherName": "Joanne S.",
+   "startDateTimeUTC": "2026-12-23T18:45:00+01:00",
+   "endDateTimeUTC": "2026-12-23T19:35:00+01:00",
    "category": {
-    "id": 7,
-    "name": "Dance"
+    "id": 4,
+    "name": "Pilates"
    },
    "spots": {
-    "max": 15
+    "max": 18
    },
    "planTypesB2C": [
     "M",
@@ -65519,7 +65584,7 @@
     "XL"
    ],
    "isPlusCheckin": false,
-   "venue": "24535"
+   "venue": "hot-aura"
   },
   {
    "id": 110502742,
@@ -65752,27 +65817,6 @@
    "venue": "lyra"
   },
   {
-   "id": 110501320,
-   "title": "Feminine Twerk Flow",
-   "teacherName": "Pauline",
-   "startDateTimeUTC": "2026-12-23T19:30:00+01:00",
-   "endDateTimeUTC": "2026-12-23T20:30:00+01:00",
-   "category": {
-    "id": 7,
-    "name": "Dance"
-   },
-   "spots": {
-    "max": 10
-   },
-   "planTypesB2C": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "24535"
-  },
-  {
    "id": 110498171,
    "title": "Barre - R'n'B Hip Hop Floor Barre",
    "teacherName": "Naima S.",
@@ -65917,27 +65961,6 @@
    ],
    "isPlusCheckin": false,
    "venue": "holmes-place-boutique"
-  },
-  {
-   "id": 110501349,
-   "title": "Heels (Intermediate)",
-   "teacherName": "Charly",
-   "startDateTimeUTC": "2026-12-23T20:00:00+01:00",
-   "endDateTimeUTC": "2026-12-23T21:00:00+01:00",
-   "category": {
-    "id": 7,
-    "name": "Dance"
-   },
-   "spots": {
-    "max": 15
-   },
-   "planTypesB2C": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "isPlusCheckin": false,
-   "venue": "24535"
   },
   {
    "id": 110502507,
@@ -66239,6 +66262,1790 @@
    "teacherName": "Your C.",
    "startDateTimeUTC": "2026-12-23T23:00:00+01:00",
    "endDateTimeUTC": "2026-12-23T23:55:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 5
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "laudace-studio"
+  },
+  {
+   "id": 110540044,
+   "title": "Reformer Pilates Session",
+   "teacherName": "Your C.",
+   "startDateTimeUTC": "2026-12-24T05:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T06:00:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 5
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "laudace-studio"
+  },
+  {
+   "id": 110540088,
+   "title": "Reformer Pilates Session",
+   "teacherName": "Your C.",
+   "startDateTimeUTC": "2026-12-24T06:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T07:00:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 5
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "laudace-studio"
+  },
+  {
+   "id": 110551930,
+   "title": "Reformer Class",
+   "teacherName": "Ksenia",
+   "startDateTimeUTC": "2026-12-24T07:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T07:45:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 12
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "asa-studio"
+  },
+  {
+   "id": 110540260,
+   "title": "YOGA.NOW Flow EN",
+   "teacherName": "Andreia T.",
+   "startDateTimeUTC": "2026-12-24T07:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T07:45:00+01:00",
+   "category": {
+    "id": 6,
+    "name": "Yoga"
+   },
+   "spots": {
+    "max": 20
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "halenow-prenzlauer-berg"
+  },
+  {
+   "id": 110540137,
+   "title": "Reformer Pilates Session",
+   "teacherName": "Your C.",
+   "startDateTimeUTC": "2026-12-24T07:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T08:00:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 5
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "laudace-studio"
+  },
+  {
+   "id": 110540535,
+   "title": "1,5 Std. Hale.GYM",
+   "teacherName": "Room",
+   "startDateTimeUTC": "2026-12-24T07:30:00+01:00",
+   "endDateTimeUTC": "2026-12-24T09:00:00+01:00",
+   "category": {
+    "id": 1,
+    "name": "Fitness"
+   },
+   "spots": {
+    "max": 14
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "halenow-egym"
+  },
+  {
+   "id": 110551945,
+   "title": "Reformer Class",
+   "teacherName": "Ksenia",
+   "startDateTimeUTC": "2026-12-24T08:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T08:45:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 12
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "asa-studio"
+  },
+  {
+   "id": 110540371,
+   "title": "Reformer Pilates Session",
+   "teacherName": "Your C.",
+   "startDateTimeUTC": "2026-12-24T08:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T09:00:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 5
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "laudace-studio"
+  },
+  {
+   "id": 110540606,
+   "title": "REFORMER Full Body | Experienced | ENG",
+   "teacherName": "Maria F.",
+   "startDateTimeUTC": "2026-12-24T08:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T08:45:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 22
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "pilates4all-reformer-pilates-prenzlauer-berg"
+  },
+  {
+   "id": 110504834,
+   "title": "ROFORM STUDIO 1",
+   "teacherName": "Chris",
+   "startDateTimeUTC": "2026-12-24T08:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T08:50:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 18
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "rostudios-berlin-prenzlauer-berg"
+  },
+  {
+   "id": 110541008,
+   "title": "BARRE.NOW DE",
+   "teacherName": "Samantha G.",
+   "startDateTimeUTC": "2026-12-24T08:15:00+01:00",
+   "endDateTimeUTC": "2026-12-24T09:00:00+01:00",
+   "category": {
+    "id": 1378,
+    "name": "Barre"
+   },
+   "spots": {
+    "max": 18
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "halenow-prenzlauer-berg"
+  },
+  {
+   "id": 110505099,
+   "title": "ROFORM STUDIO 2",
+   "teacherName": "Rona",
+   "startDateTimeUTC": "2026-12-24T08:30:00+01:00",
+   "endDateTimeUTC": "2026-12-24T09:20:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 15
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "rostudios-berlin-prenzlauer-berg-studio-2"
+  },
+  {
+   "id": 110551942,
+   "title": "Reformer Class",
+   "teacherName": "Lila",
+   "startDateTimeUTC": "2026-12-24T09:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T09:45:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 12
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "asa-studio"
+  },
+  {
+   "id": 110541020,
+   "title": "1,5 Std. Hale.GYM",
+   "teacherName": "Room",
+   "startDateTimeUTC": "2026-12-24T09:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T10:30:00+01:00",
+   "category": {
+    "id": 1,
+    "name": "Fitness"
+   },
+   "spots": {
+    "max": 14
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "halenow-egym"
+  },
+  {
+   "id": 110540890,
+   "title": "Reformer Pilates Session",
+   "teacherName": "Your C.",
+   "startDateTimeUTC": "2026-12-24T09:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T10:00:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 5
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "laudace-studio"
+  },
+  {
+   "id": 110541075,
+   "title": "REFORMER Abs & Ass | ENG",
+   "teacherName": "Maria F.",
+   "startDateTimeUTC": "2026-12-24T09:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T09:45:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 22
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "pilates4all-reformer-pilates-prenzlauer-berg"
+  },
+  {
+   "id": 110504838,
+   "title": "ROFORM STUDIO 1",
+   "teacherName": "Chris",
+   "startDateTimeUTC": "2026-12-24T09:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T09:50:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 18
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "rostudios-berlin-prenzlauer-berg"
+  },
+  {
+   "id": 110541796,
+   "title": "REFORM.NOW Flow DE/EN",
+   "teacherName": "Sergey K.",
+   "startDateTimeUTC": "2026-12-24T09:15:00+01:00",
+   "endDateTimeUTC": "2026-12-24T10:10:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 12
+   },
+   "planTypesB2C": [
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "halenow-prenzlauer-berg-pilates-reformer"
+  },
+  {
+   "id": 110505112,
+   "title": "ROFORM STUDIO 2",
+   "teacherName": "Rona",
+   "startDateTimeUTC": "2026-12-24T09:30:00+01:00",
+   "endDateTimeUTC": "2026-12-24T10:20:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 15
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "rostudios-berlin-prenzlauer-berg-studio-2"
+  },
+  {
+   "id": 110551947,
+   "title": "Reformer Class",
+   "teacherName": "Lila",
+   "startDateTimeUTC": "2026-12-24T10:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T10:45:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 12
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "asa-studio"
+  },
+  {
+   "id": 110541775,
+   "title": "Reformer Pilates Session",
+   "teacherName": "Your C.",
+   "startDateTimeUTC": "2026-12-24T10:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T11:00:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 5
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "laudace-studio"
+  },
+  {
+   "id": 110541913,
+   "title": "REFORMER Full Body | Beginner | ENG",
+   "teacherName": "Maria F.",
+   "startDateTimeUTC": "2026-12-24T10:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T10:45:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 22
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "pilates4all-reformer-pilates-prenzlauer-berg"
+  },
+  {
+   "id": 110504820,
+   "title": "ROFORM STUDIO 1",
+   "teacherName": "Laura R.",
+   "startDateTimeUTC": "2026-12-24T10:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T10:50:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 18
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "rostudios-berlin-prenzlauer-berg"
+  },
+  {
+   "id": 110542768,
+   "title": "1,5 Std. Hale.GYM",
+   "teacherName": "Room",
+   "startDateTimeUTC": "2026-12-24T10:30:00+01:00",
+   "endDateTimeUTC": "2026-12-24T12:00:00+01:00",
+   "category": {
+    "id": 1,
+    "name": "Fitness"
+   },
+   "spots": {
+    "max": 14
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "halenow-egym"
+  },
+  {
+   "id": 110505129,
+   "title": "ROFORM STUDIO 2",
+   "teacherName": "Lea M.",
+   "startDateTimeUTC": "2026-12-24T10:30:00+01:00",
+   "endDateTimeUTC": "2026-12-24T11:20:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 15
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "rostudios-berlin-prenzlauer-berg-studio-2"
+  },
+  {
+   "id": 110542612,
+   "title": "Pole L2 · Beginners Experts",
+   "teacherName": "Louise H.",
+   "startDateTimeUTC": "2026-12-24T10:50:00+01:00",
+   "endDateTimeUTC": "2026-12-24T11:50:00+01:00",
+   "category": {
+    "id": 135,
+    "name": "Pole Dance"
+   },
+   "spots": {
+    "max": 8
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "boogaloo-tanzstudio"
+  },
+  {
+   "id": 110551928,
+   "title": "Stretching",
+   "teacherName": "Lena",
+   "startDateTimeUTC": "2026-12-24T11:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T11:45:00+01:00",
+   "category": {
+    "id": 4,
+    "name": "Pilates"
+   },
+   "spots": {
+    "max": 11
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "asa-studio"
+  },
+  {
+   "id": 110542741,
+   "title": "Reformer Pilates Session",
+   "teacherName": "Your C.",
+   "startDateTimeUTC": "2026-12-24T11:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T12:00:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 5
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "laudace-studio"
+  },
+  {
+   "id": 110504845,
+   "title": "ROFORM STUDIO 1",
+   "teacherName": "Laura R.",
+   "startDateTimeUTC": "2026-12-24T11:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T11:50:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 18
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "rostudios-berlin-prenzlauer-berg"
+  },
+  {
+   "id": 110543311,
+   "title": "Open Training - Pole",
+   "teacherName": "Shilpashree M.",
+   "startDateTimeUTC": "2026-12-24T11:25:00+01:00",
+   "endDateTimeUTC": "2026-12-24T12:25:00+01:00",
+   "category": {
+    "id": 1,
+    "name": "Fitness"
+   },
+   "spots": {
+    "max": 15
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "lyra-prenzlauerberg"
+  },
+  {
+   "id": 110505162,
+   "title": "ROFORM STUDIO 2",
+   "teacherName": "Lea M.",
+   "startDateTimeUTC": "2026-12-24T11:30:00+01:00",
+   "endDateTimeUTC": "2026-12-24T12:20:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 15
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "rostudios-berlin-prenzlauer-berg-studio-2"
+  },
+  {
+   "id": 110543308,
+   "title": "Pole L3 Advanced Experts",
+   "teacherName": "Francesca F.",
+   "startDateTimeUTC": "2026-12-24T11:50:00+01:00",
+   "endDateTimeUTC": "2026-12-24T12:50:00+01:00",
+   "category": {
+    "id": 135,
+    "name": "Pole Dance"
+   },
+   "spots": {
+    "max": 10
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "lyra"
+  },
+  {
+   "id": 110551951,
+   "title": "ASA Mom´s Club / Prenatal Class",
+   "teacherName": "Lena K.",
+   "startDateTimeUTC": "2026-12-24T12:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T12:45:00+01:00",
+   "category": {
+    "id": 4,
+    "name": "Pilates"
+   },
+   "spots": {
+    "max": 11
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "asa-studio"
+  },
+  {
+   "id": 110543291,
+   "title": "Pole L1 - Beginners",
+   "teacherName": "Louise H.",
+   "startDateTimeUTC": "2026-12-24T12:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T13:00:00+01:00",
+   "category": {
+    "id": 135,
+    "name": "Pole Dance"
+   },
+   "spots": {
+    "max": 10
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "boogaloo-tanzstudio"
+  },
+  {
+   "id": 110543229,
+   "title": "Reformer Pilates Session",
+   "teacherName": "Your C.",
+   "startDateTimeUTC": "2026-12-24T12:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T13:00:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 5
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "laudace-studio"
+  },
+  {
+   "id": 110543524,
+   "title": "REFORMER Abs & Ass | ENG",
+   "teacherName": "BASIC T.",
+   "startDateTimeUTC": "2026-12-24T12:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T12:45:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 22
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "pilates4all-reformer-pilates-prenzlauer-berg"
+  },
+  {
+   "id": 110504833,
+   "title": "ROFORM STUDIO 1",
+   "teacherName": "Jack",
+   "startDateTimeUTC": "2026-12-24T12:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T12:50:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 18
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "rostudios-berlin-prenzlauer-berg"
+  },
+  {
+   "id": 110549952,
+   "title": "PUSH. Lunch Break Pilates",
+   "teacherName": "Rommy",
+   "startDateTimeUTC": "2026-12-24T12:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T12:45:00+01:00",
+   "category": {
+    "id": 4,
+    "name": "Pilates"
+   },
+   "spots": {
+    "max": 15
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "studio-berlin"
+  },
+  {
+   "id": 110545228,
+   "title": "PILATES.NOW Flow EN",
+   "teacherName": "Silvia B.",
+   "startDateTimeUTC": "2026-12-24T12:30:00+01:00",
+   "endDateTimeUTC": "2026-12-24T13:15:00+01:00",
+   "category": {
+    "id": 4,
+    "name": "Pilates"
+   },
+   "spots": {
+    "max": 22
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "halenow-prenzlauer-berg"
+  },
+  {
+   "id": 110551350,
+   "title": "HOT Infrared x Pilates",
+   "teacherName": "Emilie B.",
+   "startDateTimeUTC": "2026-12-24T12:30:00+01:00",
+   "endDateTimeUTC": "2026-12-24T13:15:00+01:00",
+   "category": {
+    "id": 4,
+    "name": "Pilates"
+   },
+   "spots": {
+    "max": 29
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "holmes-place-boutique"
+  },
+  {
+   "id": 110505134,
+   "title": "ROFORM STUDIO 2",
+   "teacherName": "Lea M.",
+   "startDateTimeUTC": "2026-12-24T12:30:00+01:00",
+   "endDateTimeUTC": "2026-12-24T13:20:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 15
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "rostudios-berlin-prenzlauer-berg-studio-2"
+  },
+  {
+   "id": 110545094,
+   "title": "Pole L0 Absolute Beginners",
+   "teacherName": "Cecilia G.",
+   "startDateTimeUTC": "2026-12-24T12:35:00+01:00",
+   "endDateTimeUTC": "2026-12-24T13:35:00+01:00",
+   "category": {
+    "id": 135,
+    "name": "Pole Dance"
+   },
+   "spots": {
+    "max": 15
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "lyra-prenzlauerberg"
+  },
+  {
+   "id": 110545159,
+   "title": "Reformer Pilates Session",
+   "teacherName": "Your C.",
+   "startDateTimeUTC": "2026-12-24T13:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T14:00:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 5
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "laudace-studio"
+  },
+  {
+   "id": 110545093,
+   "title": "Pole Acro Flow Level 1+ Beginner / Intermediate",
+   "teacherName": "Francesca F.",
+   "startDateTimeUTC": "2026-12-24T13:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T14:00:00+01:00",
+   "category": {
+    "id": 135,
+    "name": "Pole Dance"
+   },
+   "spots": {
+    "max": 10
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "lyra"
+  },
+  {
+   "id": 110545232,
+   "title": "REFORMER Full Body | Beginner | ENG",
+   "teacherName": "BASIC T.",
+   "startDateTimeUTC": "2026-12-24T13:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T13:45:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 22
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "pilates4all-reformer-pilates-prenzlauer-berg"
+  },
+  {
+   "id": 110504824,
+   "title": "ROFORM STUDIO 1",
+   "teacherName": "Jack",
+   "startDateTimeUTC": "2026-12-24T13:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T13:50:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 18
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "rostudios-berlin-prenzlauer-berg"
+  },
+  {
+   "id": 110549951,
+   "title": "PUSH. Pilates + Weights",
+   "teacherName": "Rommy",
+   "startDateTimeUTC": "2026-12-24T13:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T13:45:00+01:00",
+   "category": {
+    "id": 4,
+    "name": "Pilates"
+   },
+   "spots": {
+    "max": 15
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "studio-berlin"
+  },
+  {
+   "id": 110545401,
+   "title": "Pole L1 - Spinning Beginner",
+   "teacherName": "Louise H.",
+   "startDateTimeUTC": "2026-12-24T13:10:00+01:00",
+   "endDateTimeUTC": "2026-12-24T14:10:00+01:00",
+   "category": {
+    "id": 135,
+    "name": "Pole Dance"
+   },
+   "spots": {
+    "max": 8
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "boogaloo-tanzstudio"
+  },
+  {
+   "id": 110551937,
+   "title": "ASA Mom´s Club / Postnatal Class",
+   "teacherName": "Ksenia",
+   "startDateTimeUTC": "2026-12-24T13:30:00+01:00",
+   "endDateTimeUTC": "2026-12-24T14:15:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 12
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "asa-studio"
+  },
+  {
+   "id": 110505156,
+   "title": "ROFORM STUDIO 2",
+   "teacherName": "Tjasa",
+   "startDateTimeUTC": "2026-12-24T13:30:00+01:00",
+   "endDateTimeUTC": "2026-12-24T14:20:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 15
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "rostudios-berlin-prenzlauer-berg-studio-2"
+  },
+  {
+   "id": 110545904,
+   "title": "Spinning Pole L1 Advanced Beginners",
+   "teacherName": "Angelko R.",
+   "startDateTimeUTC": "2026-12-24T13:45:00+01:00",
+   "endDateTimeUTC": "2026-12-24T14:45:00+01:00",
+   "category": {
+    "id": 135,
+    "name": "Pole Dance"
+   },
+   "spots": {
+    "max": 15
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "lyra-prenzlauerberg"
+  },
+  {
+   "id": 110551828,
+   "title": "Pelvic Floor & Pilates (EN)",
+   "teacherName": "Kátia S.",
+   "startDateTimeUTC": "2026-12-24T13:45:00+01:00",
+   "endDateTimeUTC": "2026-12-24T14:30:00+01:00",
+   "category": {
+    "id": 4,
+    "name": "Pilates"
+   },
+   "spots": {
+    "max": 8
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "mysenses"
+  },
+  {
+   "id": 110546119,
+   "title": "Reformer Pilates Session",
+   "teacherName": "Your C.",
+   "startDateTimeUTC": "2026-12-24T14:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T15:00:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 5
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "laudace-studio"
+  },
+  {
+   "id": 110505219,
+   "title": "ROFORM STUDIO 1",
+   "teacherName": "Jack",
+   "startDateTimeUTC": "2026-12-24T14:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T14:50:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 18
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "rostudios-berlin-prenzlauer-berg"
+  },
+  {
+   "id": 110546382,
+   "title": "Pole L0 Absolute Beginners",
+   "teacherName": "Francesca F.",
+   "startDateTimeUTC": "2026-12-24T14:10:00+01:00",
+   "endDateTimeUTC": "2026-12-24T15:10:00+01:00",
+   "category": {
+    "id": 135,
+    "name": "Pole Dance"
+   },
+   "spots": {
+    "max": 13
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "lyra"
+  },
+  {
+   "id": 110546304,
+   "title": "Pole L2 · Beginners Experts",
+   "teacherName": "Louise H.",
+   "startDateTimeUTC": "2026-12-24T14:20:00+01:00",
+   "endDateTimeUTC": "2026-12-24T15:20:00+01:00",
+   "category": {
+    "id": 135,
+    "name": "Pole Dance"
+   },
+   "spots": {
+    "max": 8
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "boogaloo-tanzstudio"
+  },
+  {
+   "id": 110505246,
+   "title": "ROFORM STUDIO 2",
+   "teacherName": "Tjasa",
+   "startDateTimeUTC": "2026-12-24T14:30:00+01:00",
+   "endDateTimeUTC": "2026-12-24T15:20:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 15
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "rostudios-berlin-prenzlauer-berg-studio-2"
+  },
+  {
+   "id": 110546383,
+   "title": "Pole L2 Intermediate",
+   "teacherName": "Angelko R.",
+   "startDateTimeUTC": "2026-12-24T14:55:00+01:00",
+   "endDateTimeUTC": "2026-12-24T15:55:00+01:00",
+   "category": {
+    "id": 135,
+    "name": "Pole Dance"
+   },
+   "spots": {
+    "max": 15
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "lyra-prenzlauerberg"
+  },
+  {
+   "id": 110546386,
+   "title": "Reformer Pilates Session",
+   "teacherName": "Your C.",
+   "startDateTimeUTC": "2026-12-24T15:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T16:00:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 5
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "laudace-studio"
+  },
+  {
+   "id": 110546786,
+   "title": "Open Training - Pole",
+   "teacherName": "Shilpashree M.",
+   "startDateTimeUTC": "2026-12-24T15:20:00+01:00",
+   "endDateTimeUTC": "2026-12-24T16:20:00+01:00",
+   "category": {
+    "id": 1,
+    "name": "Fitness"
+   },
+   "spots": {
+    "max": 10
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "lyra"
+  },
+  {
+   "id": 110546764,
+   "title": "Reformer Pilates Session",
+   "teacherName": "Your C.",
+   "startDateTimeUTC": "2026-12-24T16:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T17:00:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 5
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "laudace-studio"
+  },
+  {
+   "id": 110547202,
+   "title": "Sensual Pole Heels L1+",
+   "teacherName": "Dora T.",
+   "startDateTimeUTC": "2026-12-24T16:10:00+01:00",
+   "endDateTimeUTC": "2026-12-24T17:10:00+01:00",
+   "category": {
+    "id": 135,
+    "name": "Pole Dance"
+   },
+   "spots": {
+    "max": 15
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "lyra-prenzlauerberg"
+  },
+  {
+   "id": 110547258,
+   "title": "STRONG.NOW Full Body EN",
+   "teacherName": "Fatima A.",
+   "startDateTimeUTC": "2026-12-24T16:30:00+01:00",
+   "endDateTimeUTC": "2026-12-24T17:15:00+01:00",
+   "category": {
+    "id": 233,
+    "name": "Functional Training"
+   },
+   "spots": {
+    "max": 22
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "halenow-prenzlauer-berg"
+  },
+  {
+   "id": 110547206,
+   "title": "Pole High Heels Old School L1+",
+   "teacherName": "Anastasiia C.",
+   "startDateTimeUTC": "2026-12-24T16:30:00+01:00",
+   "endDateTimeUTC": "2026-12-24T17:30:00+01:00",
+   "category": {
+    "id": 135,
+    "name": "Pole Dance"
+   },
+   "spots": {
+    "max": 10
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "lyra"
+  },
+  {
+   "id": 110547275,
+   "title": "Pole L3 - Intermediate",
+   "teacherName": "Valeria C.",
+   "startDateTimeUTC": "2026-12-24T17:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T18:00:00+01:00",
+   "category": {
+    "id": 135,
+    "name": "Pole Dance"
+   },
+   "spots": {
+    "max": 6
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "boogaloo-tanzstudio"
+  },
+  {
+   "id": 110547274,
+   "title": "Reformer Pilates Session",
+   "teacherName": "Your C.",
+   "startDateTimeUTC": "2026-12-24T17:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T18:00:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 5
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "laudace-studio"
+  },
+  {
+   "id": 110547777,
+   "title": "Intro to Spinning Pole L0",
+   "teacherName": "Angelko R.",
+   "startDateTimeUTC": "2026-12-24T17:20:00+01:00",
+   "endDateTimeUTC": "2026-12-24T18:20:00+01:00",
+   "category": {
+    "id": 135,
+    "name": "Pole Dance"
+   },
+   "spots": {
+    "max": 15
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "lyra-prenzlauerberg"
+  },
+  {
+   "id": 110550952,
+   "title": "The Gift of Presence – USC + 15-25 euros slinding scale",
+   "teacherName": "Carolina",
+   "startDateTimeUTC": "2026-12-24T17:30:00+01:00",
+   "endDateTimeUTC": "2026-12-24T20:30:00+01:00",
+   "category": {
+    "id": 13,
+    "name": "Meditation"
+   },
+   "spots": {
+    "max": 15
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "studio-berlin"
+  },
+  {
+   "id": 110547775,
+   "title": "Pole Flying Heels L1- L2 Intermediate",
+   "teacherName": "Anastasiia C.",
+   "startDateTimeUTC": "2026-12-24T17:40:00+01:00",
+   "endDateTimeUTC": "2026-12-24T18:40:00+01:00",
+   "category": {
+    "id": 135,
+    "name": "Pole Dance"
+   },
+   "spots": {
+    "max": 10
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "lyra"
+  },
+  {
+   "id": 110547863,
+   "title": "Reformer Pilates Session",
+   "teacherName": "Your C.",
+   "startDateTimeUTC": "2026-12-24T18:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T19:00:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 5
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "laudace-studio"
+  },
+  {
+   "id": 110548145,
+   "title": "Pole L1/2 - Beginners Experts",
+   "teacherName": "Valeria C.",
+   "startDateTimeUTC": "2026-12-24T18:10:00+01:00",
+   "endDateTimeUTC": "2026-12-24T19:10:00+01:00",
+   "category": {
+    "id": 135,
+    "name": "Pole Dance"
+   },
+   "spots": {
+    "max": 8
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "boogaloo-tanzstudio"
+  },
+  {
+   "id": 110548450,
+   "title": "Spinning Pole L1 Advanced Beginners",
+   "teacherName": "Linh D.",
+   "startDateTimeUTC": "2026-12-24T18:30:00+01:00",
+   "endDateTimeUTC": "2026-12-24T19:30:00+01:00",
+   "category": {
+    "id": 135,
+    "name": "Pole Dance"
+   },
+   "spots": {
+    "max": 15
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "lyra-prenzlauerberg"
+  },
+  {
+   "id": 110548438,
+   "title": "Pole L1 - L2 Lower Intermediate",
+   "teacherName": "Anastasiia C.",
+   "startDateTimeUTC": "2026-12-24T18:50:00+01:00",
+   "endDateTimeUTC": "2026-12-24T19:50:00+01:00",
+   "category": {
+    "id": 135,
+    "name": "Pole Dance"
+   },
+   "spots": {
+    "max": 13
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "lyra"
+  },
+  {
+   "id": 110548494,
+   "title": "Reformer Pilates Session",
+   "teacherName": "Your C.",
+   "startDateTimeUTC": "2026-12-24T19:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T20:00:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 5
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "laudace-studio"
+  },
+  {
+   "id": 110548717,
+   "title": "Pole L2 · Beginners Experts",
+   "teacherName": "Louise H.",
+   "startDateTimeUTC": "2026-12-24T19:20:00+01:00",
+   "endDateTimeUTC": "2026-12-24T20:20:00+01:00",
+   "category": {
+    "id": 135,
+    "name": "Pole Dance"
+   },
+   "spots": {
+    "max": 8
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "boogaloo-tanzstudio"
+  },
+  {
+   "id": 110550612,
+   "title": "Advanced Calisthenics",
+   "teacherName": "Chris",
+   "startDateTimeUTC": "2026-12-24T19:30:00+01:00",
+   "endDateTimeUTC": "2026-12-24T20:30:00+01:00",
+   "category": {
+    "id": 233,
+    "name": "Functional Training"
+   },
+   "spots": {
+    "max": 18
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "berlin-movement-lab"
+  },
+  {
+   "id": 110548943,
+   "title": "Sensual Pole Heels L1+",
+   "teacherName": "Linh D.",
+   "startDateTimeUTC": "2026-12-24T19:40:00+01:00",
+   "endDateTimeUTC": "2026-12-24T20:40:00+01:00",
+   "category": {
+    "id": 135,
+    "name": "Pole Dance"
+   },
+   "spots": {
+    "max": 15
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "lyra-prenzlauerberg"
+  },
+  {
+   "id": 110549062,
+   "title": "Reformer Pilates Session",
+   "teacherName": "Your C.",
+   "startDateTimeUTC": "2026-12-24T20:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T21:00:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 5
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "laudace-studio"
+  },
+  {
+   "id": 110548949,
+   "title": "Pole L0 Absolute Beginners",
+   "teacherName": "Anastasiia C.",
+   "startDateTimeUTC": "2026-12-24T20:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T21:00:00+01:00",
+   "category": {
+    "id": 135,
+    "name": "Pole Dance"
+   },
+   "spots": {
+    "max": 13
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "lyra"
+  },
+  {
+   "id": 110549183,
+   "title": "Feminine Twerk",
+   "teacherName": "Katrina M.",
+   "startDateTimeUTC": "2026-12-24T20:30:00+01:00",
+   "endDateTimeUTC": "2026-12-24T21:30:00+01:00",
+   "category": {
+    "id": 7,
+    "name": "Dance"
+   },
+   "spots": {
+    "max": 7
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "boogaloo-tanzstudio"
+  },
+  {
+   "id": 110549311,
+   "title": "Pole Low Flow L0 (Heels opt.)",
+   "teacherName": "Linh D.",
+   "startDateTimeUTC": "2026-12-24T20:50:00+01:00",
+   "endDateTimeUTC": "2026-12-24T21:50:00+01:00",
+   "category": {
+    "id": 135,
+    "name": "Pole Dance"
+   },
+   "spots": {
+    "max": 15
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "lyra-prenzlauerberg"
+  },
+  {
+   "id": 110549283,
+   "title": "Reformer Pilates Session",
+   "teacherName": "Your C.",
+   "startDateTimeUTC": "2026-12-24T21:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T22:00:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 5
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "laudace-studio"
+  },
+  {
+   "id": 110549475,
+   "title": "Open Training - Pole",
+   "teacherName": "Shilpashree M.",
+   "startDateTimeUTC": "2026-12-24T21:10:00+01:00",
+   "endDateTimeUTC": "2026-12-24T22:10:00+01:00",
+   "category": {
+    "id": 1,
+    "name": "Fitness"
+   },
+   "spots": {
+    "max": 10
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "lyra"
+  },
+  {
+   "id": 110549453,
+   "title": "Reformer Pilates Session",
+   "teacherName": "Your C.",
+   "startDateTimeUTC": "2026-12-24T22:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T23:00:00+01:00",
+   "category": {
+    "id": 344,
+    "name": "Pilates Reformer"
+   },
+   "spots": {
+    "max": 5
+   },
+   "planTypesB2C": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "isPlusCheckin": false,
+   "venue": "laudace-studio"
+  },
+  {
+   "id": 110549580,
+   "title": "55 Reformer Session",
+   "teacherName": "Your C.",
+   "startDateTimeUTC": "2026-12-24T23:00:00+01:00",
+   "endDateTimeUTC": "2026-12-24T23:55:00+01:00",
    "category": {
     "id": 344,
     "name": "Pilates Reformer"
